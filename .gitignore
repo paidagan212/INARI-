@@ -1,0 +1,50 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+publish/
+out/
+*.dll
+*.exe
+*.pdb
+
+# Local build references; copy from your own game install and third-party downloads
+libs/
+plugin/libs/
+
+# IDE and OS files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+.DS_Store
+Thumbs.db
+
+# Logs and generated or personal configuration
+*.log
+logs/
+output_log.txt
+Player.log
+*.cfg
+*.last_saved.cfg
+*.once
+
+# Backups
+*.bak
+*.bak*
+*.orig
+*.tmp
+*~
+backup/
+backups/
+backup_*/
+**/backup*/
+
+# Game files, assets and saves
+Inari_Data/
+*.bundle
+*.assets
+*.resS
+*.save
+*.sav
+*.es3
