@@ -1,3 +1,4 @@
+
 # INARI-
 这是INARI游戏试玩版的汉化包以及修改器，可以在language中调出第三种语言（中文）。
 按下Home键（没有Home按键的兄弟可以按ALT+F3或ALT+Fn+3）注：NVDIA控制台会使用快捷键ALT+F3，如需使用INARI控制面板须关闭NVIDA快捷键。
@@ -8,6 +9,8 @@ INARI修改器除了内置设置，还能修改我方的移速、生命值、攻
 ---
 
 这是面向 Windows 版 **INARI The Seven Daughters Playtest** 的非官方汉化插件和控制面板。
+
+<img width="2557" height="1597" alt="屏幕截图 2026-12-29 211931" src="https://github.com/user-attachments/assets/7cdaabd1-f25e-4c07-813d-0eca4ced0918" />
 
 - **中文汉化**：在游戏原有的英语（English）和韩语（한국어）之外，新增第三种语言 **中文**（zh-Hans）。英语和韩语仍然保留，译文存放在 plugin/translations.json。
 - **控制面板**：设置左键近战自动吸附、亮度、音量等游戏设置，以及玩家和敌人的属性。
@@ -22,6 +25,8 @@ INARI修改器除了内置设置，还能修改我方的移速、生命值、攻
 | overlay/ | 控制面板源码、默认路径配置和手动启动脚本 |
 | doorstop_config.ini | Unity Doorstop 加载插件所用的配置 |
 | THIRD_PARTY_NOTICES.md | 第三方组件及其来源 |
+
+<img width="2557" height="1597" alt="屏幕截图 2026-12-29 211939" src="https://github.com/user-attachments/assets/ee2e03dc-6ee7-473c-bd43-b68b34674bcb" />
 
 ## 使用控制面板
 
